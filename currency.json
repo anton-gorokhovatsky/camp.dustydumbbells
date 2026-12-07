@@ -1,7 +1,7 @@
 {
   "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=05%2F12%2F2026",
   "effectiveDate": "2026-12-05",
-  "fetchedAt": "2026-12-06T12:01:57.456Z",
+  "fetchedAt": "2026-12-07T13:38:36.648Z",
   "rates": {
     "USD": {
       "nominal": 1,
