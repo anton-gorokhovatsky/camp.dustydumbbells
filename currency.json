@@ -1,22 +1,22 @@
 {
-  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=08%2F12%2F2026",
-  "effectiveDate": "2026-12-08",
-  "fetchedAt": "2026-12-08T14:33:30.972Z",
+  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=09%2F12%2F2026",
+  "effectiveDate": "2026-12-09",
+  "fetchedAt": "2026-12-09T16:53:24.632Z",
   "rates": {
     "USD": {
       "nominal": 1,
-      "value": 83.2502,
-      "rubPerUnit": 83.2502
+      "value": 83.7995,
+      "rubPerUnit": 83.7995
     },
     "EUR": {
       "nominal": 1,
-      "value": 89.9185,
-      "rubPerUnit": 89.9185
+      "value": 91.0482,
+      "rubPerUnit": 91.0482
     },
     "TRY": {
       "nominal": 10,
-      "value": 16.3704,
-      "rubPerUnit": 1.63704
+      "value": 16.4395,
+      "rubPerUnit": 1.64395
     }
   }
 }
